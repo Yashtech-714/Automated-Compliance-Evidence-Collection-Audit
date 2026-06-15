@@ -1,0 +1,121 @@
+{
+  "executive_summary": {
+    "total_requirements": 9,
+    "status_counts": {
+      "STALE": 9
+    },
+    "confidence_counts": {
+      "Low confidence": 9
+    }
+  },
+  "findings": [
+    {
+      "requirement_id": "001-REQ1",
+      "requirement": "All data at rest must be encrypted using AES-256 or stronger",
+      "status": "STALE",
+      "evidence": "Audit log showing 4424 records collected",
+      "framework": "GDPR Article 32, NIST SC-7, PCI-DSS 3.4",
+      "narrative": "All data at rest must be encrypted using AES-256 or stronger. Evidence from Audit log showing 4424 records collected supports the control. Requirement aligns with GDPR Article 32, NIST SC-7, PCI-DSS 3.4. Current status: STALE.",
+      "confidence": 0.15,
+      "confidence_band": "Low confidence",
+      "similarity": 0.1542,
+      "evidence_id": "EVD00157"
+    },
+    {
+      "requirement_id": "001-REQ2",
+      "requirement": "Encryption keys must be rotated at least annually",
+      "status": "STALE",
+      "evidence": "Audit log showing 3659 records collected",
+      "framework": "NIST SC-7, ISO 27001 A.10.1.1",
+      "narrative": "Encryption keys must be rotated at least annually. Evidence from Audit log showing 3659 records collected supports the control. Requirement aligns with NIST SC-7, ISO 27001 A.10.1.1. Current status: STALE.",
+      "confidence": 0.14,
+      "confidence_band": "Low confidence",
+      "similarity": 0.1363,
+      "evidence_id": "EVD00434"
+    },
+    {
+      "requirement_id": "001-REQ3",
+      "requirement": "Data in transit must use TLS 1.2 or higher",
+      "status": "STALE",
+      "evidence": "Audit log showing 2306 records collected",
+      "framework": "GDPR Article 32, NIST SC-7",
+      "narrative": "Data in transit must use TLS 1.2 or higher. Evidence from Audit log showing 2306 records collected supports the control. Requirement aligns with GDPR Article 32, NIST SC-7. Current status: STALE.",
+      "confidence": 0.11,
+      "confidence_band": "Low confidence",
+      "similarity": 0.1122,
+      "evidence_id": "EVD00270"
+    },
+    {
+      "requirement_id": "002-REQ1",
+      "requirement": "Administrative access requires multi-factor authentication",
+      "status": "STALE",
+      "evidence": "Audit log showing 1383 records collected",
+      "framework": "NIST IA-2, CIS 5.3.1",
+      "narrative": "Administrative access requires multi-factor authentication. Evidence from Audit log showing 1383 records collected supports the control. Requirement aligns with NIST IA-2, CIS 5.3.1. Current status: STALE.",
+      "confidence": 0.13,
+      "confidence_band": "Low confidence",
+      "similarity": 0.1336,
+      "evidence_id": "EVD00352"
+    },
+    {
+      "requirement_id": "002-REQ2",
+      "requirement": "Access must follow principle of least privilege",
+      "status": "STALE",
+      "evidence": "Audit log showing 141 records collected",
+      "framework": "NIST AC-2, NIST AC-3, SOX 302",
+      "narrative": "Access must follow principle of least privilege. Evidence from Audit log showing 141 records collected supports the control. Requirement aligns with NIST AC-2, NIST AC-3, SOX 302. Current status: STALE.",
+      "confidence": 0.13,
+      "confidence_band": "Low confidence",
+      "similarity": 0.1264,
+      "evidence_id": "EVD00478"
+    },
+    {
+      "requirement_id": "002-REQ3",
+      "requirement": "Privileged accounts must have no personal use",
+      "status": "STALE",
+      "evidence": "Audit log showing 5120 records collected",
+      "framework": "NIST AC-3, CIS 4.1",
+      "narrative": "Privileged accounts must have no personal use. Evidence from Audit log showing 5120 records collected supports the control. Requirement aligns with NIST AC-3, CIS 4.1. Current status: STALE.",
+      "confidence": 0.12,
+      "confidence_band": "Low confidence",
+      "similarity": 0.1183,
+      "evidence_id": "EVD00353"
+    },
+    {
+      "requirement_id": "003-REQ1",
+      "requirement": "All access to sensitive data must be logged",
+      "status": "STALE",
+      "evidence": "Audit log showing 1070 records collected",
+      "framework": "GDPR Article 32, NIST AU-2, SOX 302",
+      "narrative": "All access to sensitive data must be logged. Evidence from Audit log showing 1070 records collected supports the control. Requirement aligns with GDPR Article 32, NIST AU-2, SOX 302. Current status: STALE.",
+      "confidence": 0.34,
+      "confidence_band": "Low confidence",
+      "similarity": 0.339,
+      "evidence_id": "EVD00357"
+    },
+    {
+      "requirement_id": "003-REQ2",
+      "requirement": "Logs must be retained for minimum 90 days",
+      "status": "STALE",
+      "evidence": "Audit log showing 9079 records collected",
+      "framework": "NIST AU-4, PCI-DSS 3.4",
+      "narrative": "Logs must be retained for minimum 90 days. Evidence from Audit log showing 9079 records collected supports the control. Requirement aligns with NIST AU-4, PCI-DSS 3.4. Current status: STALE.",
+      "confidence": 0.43,
+      "confidence_band": "Low confidence",
+      "similarity": 0.4318,
+      "evidence_id": "EVD00255"
+    },
+    {
+      "requirement_id": "003-REQ3",
+      "requirement": "Log access must be restricted and monitored",
+      "status": "STALE",
+      "evidence": "Audit log showing 7466 records collected",
+      "framework": "NIST AU-5, ISO 27001 A.10.2.3",
+      "narrative": "Log access must be restricted and monitored. Evidence from Audit log showing 7466 records collected supports the control. Requirement aligns with NIST AU-5, ISO 27001 A.10.2.3. Current status: STALE.",
+      "confidence": 0.41,
+      "confidence_band": "Low confidence",
+      "similarity": 0.4106,
+      "evidence_id": "EVD00334"
+    }
+  ]
+}
